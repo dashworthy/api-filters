@@ -21,7 +21,7 @@
         "illuminate/support": "^13.0"
     },
     "require-dev": {
-        "dashworthy/pest-plugin-arch-rails": "^0.1",
+        "dashworthy/pest-plugin-arch-rails": "^0.2",
         "larastan/larastan": "^3.9",
         "laravel/pao": "^1.0",
         "laravel/pint": "^1.29",
